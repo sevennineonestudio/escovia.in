@@ -89,7 +89,7 @@
       const apply = f => {
         let shown = 0;
         items.forEach(el => {
-          const match = f === 'all' || el.dataset.region === f;
+          const match = f === 'all' || el.dataset.region.split(' ').includes(f);
           el.hidden = !match;
           if (match) shown++;
         });
